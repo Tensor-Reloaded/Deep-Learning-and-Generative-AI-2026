@@ -1,6 +1,5 @@
 ## Lab 1
 
-***
 Check the https://github.com/Tensor-Reloaded/AI-Learning-Hub/blob/main/foundations/roadmap.md#interested-learners.
 
 Lab Notebooks:

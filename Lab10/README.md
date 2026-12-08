@@ -1,5 +1,8 @@
 ## Lab 10
 
+Lab resources:
+* [Slides](./Attention_is_all_you_need.pdf)
+***
 For self-study (for students who want to pass):
 * Attention Is All You Need: paper (https://arxiv.org/abs/1706.03762) or video (https://www.youtube.com/watch?v=iDulhoQ2pro)
 * https://jalammar.github.io/illustrated-transformer/

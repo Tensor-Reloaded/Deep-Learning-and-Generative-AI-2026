@@ -50,3 +50,5 @@ Advanced (for students who want to learn more):
   * [RandAugment: Practical automated data augmentation with a reduced search space](https://arxiv.org/abs/1909.13719)
   * [Regularization Strategy to Train Strong Classifiers with Localizable Features](https://arxiv.org/abs/1905.04899)
   * [mixup: Beyond Empirical Risk Minimization](https://arxiv.org/abs/1710.09412)
+  * [Mozaic](https://arxiv.org/pdf/2004.12432)
+  * https://github.com/albumentations-team/AlbumentationsX
